@@ -156,6 +156,17 @@ def get_bancosol(today):
     }
 
 
+def get_bcp(today):
+    html = http_get("https://www.bcp.com.bo/")
+    m_c = re.search(r'D[oó]lar\s+Compra:\s*([0-9.,]+)', html, re.I)
+    m_v = re.search(r'D[oó]lar\s+Venta:\s*([0-9.,]+)', html, re.I)
+    compra = to_float(m_c.group(1)) if m_c else None
+    venta = to_float(m_v.group(1)) if m_v else None
+    if compra is None and venta is None:
+        raise ValueError("No se encontraron tasas en HTML de BCP")
+    return {"banco": "Banco de Crédito de Bolivia", "compra": compra, "venta": venta, "fecha": today, "estado": "ok"}
+
+
 def get_banco_union(today):
     html = http_get("https://www.bancounion.com.bo/")
     m = re.search(r'Compra\s+BOB:\s*([0-9.,]+)\s*/\s*Venta:\s*([0-9.,]+)', html, re.I)
@@ -188,13 +199,24 @@ def scrape_playwright_banks(today):
         # --- BMSC ---
         try:
             page = context.new_page()
-            page.goto("https://www.bmsc.com.bo/", wait_until="networkidle", timeout=35000)
-            page.wait_for_timeout(2500)
-            text = page.inner_text("body")
-            m_c = re.search(r'Compra:\s*([0-9]+[.,][0-9]{2})', text, re.I)
-            m_v = re.search(r'Venta:\s*([0-9]+[.,][0-9]{2})', text, re.I)
-            compra = to_float(m_c.group(1)) if m_c else None
-            venta = to_float(m_v.group(1)) if m_v else None
+            page.goto("https://www.bmsc.com.bo/", wait_until="domcontentloaded", timeout=35000)
+            page.wait_for_timeout(4500)
+            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+            page.wait_for_timeout(1500)
+            text = page.evaluate("() => document.body.textContent || ''")
+            m = re.search(
+                r'D[oó]lar\s*:\s*Compra\s*:\s*([0-9]+[.,][0-9]{2})\s*Venta\s*:\s*([0-9]+[.,][0-9]{2})',
+                text,
+                re.I | re.S,
+            )
+            if not m:
+                m_c = re.search(r'Compra\s*:\s*([0-9]+[.,][0-9]{2})', text, re.I)
+                m_v = re.search(r'Venta\s*:\s*([0-9]+[.,][0-9]{2})', text, re.I)
+                compra = to_float(m_c.group(1)) if m_c else None
+                venta = to_float(m_v.group(1)) if m_v else None
+            else:
+                compra = to_float(m.group(1))
+                venta = to_float(m.group(2))
             if compra is None and venta is None:
                 raise ValueError("No se encontro Compra/Venta en texto renderizado de BMSC")
             results["Banco Mercantil Santa Cruz"] = {
@@ -230,31 +252,6 @@ def scrape_playwright_banks(today):
             page.close()
         except Exception as e:
             results["Banco Ganadero"] = {"banco": "Banco Ganadero", "error": str(e)}
-
-        # --- BCP ---
-        try:
-            page = context.new_page()
-            page.goto("https://www.bcp.com.bo/Personas", wait_until="networkidle", timeout=35000)
-            page.wait_for_timeout(2500)
-            text = page.inner_text("body")
-            m_c = re.search(r'D[oó]lar[^0-9]{0,60}Compra\s*[:\-]?\s*(?:Bs\.?)?\s*([0-9]+[.,][0-9]{2})', text, re.I | re.S)
-            m_v = re.search(r'Venta\s*[:\-]?\s*(?:Bs\.?)?\s*([0-9]+[.,][0-9]{2})', text, re.I)
-            if not m_c:
-                m_c = re.search(r'Compra\s*[:\-]?\s*(?:Bs\.?)?\s*([0-9]+[.,][0-9]{2})', text, re.I)
-            compra = to_float(m_c.group(1)) if m_c else None
-            venta = to_float(m_v.group(1)) if m_v else None
-            if compra is None and venta is None:
-                raise ValueError("No se encontro Compra/Venta en texto renderizado de BCP")
-            results["Banco de Crédito de Bolivia"] = {
-                "banco": "Banco de Crédito de Bolivia",
-                "compra": compra,
-                "venta": venta,
-                "fecha": today,
-                "estado": "ok",
-            }
-            page.close()
-        except Exception as e:
-            results["Banco de Crédito de Bolivia"] = {"banco": "Banco de Crédito de Bolivia", "error": str(e)}
 
         # --- Banco Economico ---
         try:
@@ -338,6 +335,7 @@ def main():
         ("Banco BISA", get_bisa),
         ("BancoSol", get_bancosol),
         ("Banco Unión", get_banco_union),
+        ("Banco de Crédito de Bolivia", get_bcp),
     ]
     for name, fn in direct_map:
         try:
