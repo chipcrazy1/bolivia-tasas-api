@@ -157,6 +157,31 @@ def get_bancosol(today):
     }
 
 
+def get_bmsc(today):
+    url = "https://backportal.bmsc.com.bo:1443/api/bmscservices/tipotre"
+    try:
+        resp = requests.get(url, headers={"User-Agent": UA, "Accept": "application/json"}, timeout=15, verify=False)
+        resp.raise_for_status()
+        data = resp.json()
+    except Exception:
+        res = subprocess.run(
+            ["curl", "-s", "-k", "--max-time", "20", "-A", UA, url],
+            capture_output=True, text=True, encoding="utf-8", errors="replace", check=True,
+        )
+        data = json.loads(res.stdout)
+    compra = data.get("compra")
+    venta = data.get("venta")
+    if compra is None and venta is None:
+        raise ValueError("No se encontraron tasas en API tipotre de BMSC")
+    return {
+        "banco": "Banco Mercantil Santa Cruz",
+        "compra": round(float(compra), 4) if compra is not None else None,
+        "venta": round(float(venta), 4) if venta is not None else None,
+        "fecha": today,
+        "estado": "ok",
+    }
+
+
 def get_bcp(today):
     try:
         html = http_get("https://www.bcp.com.bo/")
@@ -208,50 +233,6 @@ def scrape_playwright_banks(today):
             viewport={"width": 1366, "height": 768},
             ignore_https_errors=True,
         )
-
-        # --- BMSC ---
-        try:
-            page = context.new_page()
-            # Bloquear imagenes, fuentes y analitica para evitar timeouts en servidores lentos
-            page.route(
-                "**/*",
-                lambda route: route.abort()
-                if route.request.resource_type in ("image", "media", "font", "stylesheet")
-                or "googletagmanager" in route.request.url
-                or "google-analytics" in route.request.url
-                else route.continue_(),
-            )
-            page.goto("https://www.bmsc.com.bo/", wait_until="commit", timeout=50000)
-            page.wait_for_function(
-                "() => /Compra\\s*:\\s*\\d+[.,]\\d{2}/.test(document.body ? document.body.textContent : '')",
-                timeout=30000,
-            )
-            text = page.evaluate("() => document.body.textContent || ''")
-            m = re.search(
-                r'D[oó]lar\s*:\s*Compra\s*:\s*([0-9]+[.,][0-9]{2})\s*Venta\s*:\s*([0-9]+[.,][0-9]{2})',
-                text,
-                re.I | re.S,
-            )
-            if not m:
-                m_c = re.search(r'Compra\s*:\s*([0-9]+[.,][0-9]{2})', text, re.I)
-                m_v = re.search(r'Venta\s*:\s*([0-9]+[.,][0-9]{2})', text, re.I)
-                compra = to_float(m_c.group(1)) if m_c else None
-                venta = to_float(m_v.group(1)) if m_v else None
-            else:
-                compra = to_float(m.group(1))
-                venta = to_float(m.group(2))
-            if compra is None and venta is None:
-                raise ValueError("No se encontro Compra/Venta en texto renderizado de BMSC")
-            results["Banco Mercantil Santa Cruz"] = {
-                "banco": "Banco Mercantil Santa Cruz",
-                "compra": compra,
-                "venta": venta,
-                "fecha": today,
-                "estado": "ok",
-            }
-            page.close()
-        except Exception as e:
-            results["Banco Mercantil Santa Cruz"] = {"banco": "Banco Mercantil Santa Cruz", "error": str(e)}
 
         # --- Banco Ganadero ---
         try:
@@ -359,6 +340,7 @@ def main():
         ("BancoSol", get_bancosol),
         ("Banco Unión", get_banco_union),
         ("Banco de Crédito de Bolivia", get_bcp),
+        ("Banco Mercantil Santa Cruz", get_bmsc),
     ]
     for name, fn in direct_map:
         try:
