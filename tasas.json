@@ -1,0 +1,78 @@
+{
+  "actualizado_bot": "2026-12-09 15:16:47",
+  "binance_usdt": {
+    "compra": 12.03,
+    "venta": 12.01,
+    "estado": "ok"
+  },
+  "bcb": {
+    "tco_compra": 12.08,
+    "fecha": "2026-12-09",
+    "estado": "ok"
+  },
+  "bancos": [
+    {
+      "banco": "Banco BISA",
+      "compra": 11.38,
+      "venta": 12.21,
+      "fecha": "2026-12-09",
+      "estado": "ok"
+    },
+    {
+      "banco": "Banco Económico",
+      "compra": 11.08,
+      "venta": 12.38,
+      "fecha": "2026-12-09",
+      "estado": "ok"
+    },
+    {
+      "banco": "Banco FIE",
+      "compra": 11.08,
+      "venta": 12.43,
+      "fecha": "2026-12-09",
+      "estado": "ok"
+    },
+    {
+      "banco": "Banco Ganadero",
+      "compra": 10.8,
+      "venta": 12.38,
+      "fecha": "2026-12-09",
+      "estado": "ok"
+    },
+    {
+      "banco": "Banco Mercantil Santa Cruz",
+      "compra": null,
+      "venta": null,
+      "fecha": null,
+      "estado": "error (Page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://www.bmsc.com.bo/\", waiting until \"networkidle\"\n)"
+    },
+    {
+      "banco": "Banco Nacional de Bolivia",
+      "compra": 11.38,
+      "venta": 12.38,
+      "fecha": "2026-12-09",
+      "estado": "ok"
+    },
+    {
+      "banco": "Banco Unión",
+      "compra": 11.08,
+      "venta": 12.38,
+      "fecha": "2026-12-09",
+      "estado": "ok"
+    },
+    {
+      "banco": "Banco de Crédito de Bolivia",
+      "compra": null,
+      "venta": null,
+      "fecha": null,
+      "estado": "error (No se encontro Compra/Venta en texto renderizado de BCP)"
+    },
+    {
+      "banco": "BancoSol",
+      "compra": 10.87,
+      "venta": 12.33,
+      "fecha": "2026-12-09",
+      "estado": "ok"
+    }
+  ]
+}
