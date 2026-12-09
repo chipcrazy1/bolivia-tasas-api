@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-09 15:16:47",
+  "actualizado_bot": "2026-12-09 15:33:21",
   "binance_usdt": {
     "compra": 12.03,
-    "venta": 12.01,
+    "venta": 12.0,
     "estado": "ok"
   },
   "bcb": {
@@ -44,7 +44,7 @@
       "compra": null,
       "venta": null,
       "fecha": null,
-      "estado": "error (Page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://www.bmsc.com.bo/\", waiting until \"networkidle\"\n)"
+      "estado": "error (Page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://www.bmsc.com.bo/\", waiting until \"domcontentloaded\"\n)"
     },
     {
       "banco": "Banco Nacional de Bolivia",
@@ -65,7 +65,7 @@
       "compra": null,
       "venta": null,
       "fecha": null,
-      "estado": "error (No se encontro Compra/Venta en texto renderizado de BCP)"
+      "estado": "error (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
     },
     {
       "banco": "BancoSol",
