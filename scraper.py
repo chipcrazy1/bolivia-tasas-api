@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import subprocess
 from datetime import datetime, timezone, timedelta
 
 import requests
@@ -157,7 +158,19 @@ def get_bancosol(today):
 
 
 def get_bcp(today):
-    html = http_get("https://www.bcp.com.bo/")
+    try:
+        html = http_get("https://www.bcp.com.bo/")
+    except Exception:
+        # BCP cierra conexiones TLS simples de Python; curl con HTTP/2 funciona directo
+        res = subprocess.run(
+            ["curl", "-s", "-L", "--max-time", "25", "-A", UA, "https://www.bcp.com.bo/"],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=True,
+        )
+        html = res.stdout
     m_c = re.search(r'D[oó]lar\s+Compra:\s*([0-9.,]+)', html, re.I)
     m_v = re.search(r'D[oó]lar\s+Venta:\s*([0-9.,]+)', html, re.I)
     compra = to_float(m_c.group(1)) if m_c else None
@@ -199,10 +212,20 @@ def scrape_playwright_banks(today):
         # --- BMSC ---
         try:
             page = context.new_page()
-            page.goto("https://www.bmsc.com.bo/", wait_until="domcontentloaded", timeout=35000)
-            page.wait_for_timeout(4500)
-            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-            page.wait_for_timeout(1500)
+            # Bloquear imagenes, fuentes y analitica para evitar timeouts en servidores lentos
+            page.route(
+                "**/*",
+                lambda route: route.abort()
+                if route.request.resource_type in ("image", "media", "font", "stylesheet")
+                or "googletagmanager" in route.request.url
+                or "google-analytics" in route.request.url
+                else route.continue_(),
+            )
+            page.goto("https://www.bmsc.com.bo/", wait_until="commit", timeout=50000)
+            page.wait_for_function(
+                "() => /Compra\\s*:\\s*\\d+[.,]\\d{2}/.test(document.body ? document.body.textContent : '')",
+                timeout=30000,
+            )
             text = page.evaluate("() => document.body.textContent || ''")
             m = re.search(
                 r'D[oó]lar\s*:\s*Compra\s*:\s*([0-9]+[.,][0-9]{2})\s*Venta\s*:\s*([0-9]+[.,][0-9]{2})',
