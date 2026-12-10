@@ -1,14 +1,14 @@
 {
-  "actualizado_bot": "2026-12-10 01:37:53",
+  "actualizado_bot": "2026-12-10 05:58:51",
   "binance_usdt": {
     "compra": 11.98,
-    "venta": 11.93,
+    "venta": 11.95,
     "estado": "ok"
   },
   "bcb": {
     "tco_compra": 12.05,
     "fecha": "2026-12-10",
-    "estado": "ok"
+    "estado": "error (403 Client Error: Forbidden for url: https://www.bcb.gob.bo/)"
   },
   "bancos": [
     {
