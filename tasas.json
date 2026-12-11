@@ -1,63 +1,63 @@
 {
-  "actualizado_bot": "2026-12-10 21:19:42",
+  "actualizado_bot": "2026-12-11 01:32:06",
   "binance_usdt": {
     "compra": 11.96,
-    "venta": 11.93,
+    "venta": 12.2,
     "estado": "ok"
   },
   "bcb": {
-    "tco_compra": 12.05,
-    "fecha": "2026-12-10",
+    "tco_compra": 12.0,
+    "fecha": "2026-12-11",
     "estado": "ok"
   },
   "bancos": [
     {
       "banco": "Banco BISA",
-      "compra": 11.35,
-      "venta": 12.18,
-      "fecha": "2026-12-10",
+      "compra": 11.3,
+      "venta": 12.13,
+      "fecha": "2026-12-11",
       "estado": "ok"
     },
     {
       "banco": "Banco Económico",
-      "compra": 11.05,
-      "venta": 12.35,
-      "fecha": "2026-12-10",
+      "compra": 11.0,
+      "venta": 12.3,
+      "fecha": "2026-12-11",
       "estado": "ok"
     },
     {
       "banco": "Banco FIE",
-      "compra": 11.05,
-      "venta": 12.4,
-      "fecha": "2026-12-10",
+      "compra": 11.0,
+      "venta": 12.35,
+      "fecha": "2026-12-11",
       "estado": "ok"
     },
     {
       "banco": "Banco Ganadero",
       "compra": 10.8,
-      "venta": 12.35,
-      "fecha": "2026-12-10",
+      "venta": 12.3,
+      "fecha": "2026-12-11",
       "estado": "ok"
     },
     {
       "banco": "Banco Mercantil Santa Cruz",
-      "compra": 10.95,
-      "venta": 12.35,
-      "fecha": "2026-12-10",
+      "compra": 10.9,
+      "venta": 12.3,
+      "fecha": "2026-12-11",
       "estado": "ok"
     },
     {
       "banco": "Banco Nacional de Bolivia",
-      "compra": 11.25,
-      "venta": 12.35,
-      "fecha": "2026-12-10",
+      "compra": 11.2,
+      "venta": 12.3,
+      "fecha": "2026-12-11",
       "estado": "ok"
     },
     {
       "banco": "Banco Unión",
       "compra": 11.05,
       "venta": 12.35,
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-11",
       "estado": "ok"
     },
     {
@@ -65,13 +65,13 @@
       "compra": 11.55,
       "venta": 12.35,
       "fecha": "2026-12-10",
-      "estado": "ok"
+      "estado": "cached (Command '['curl', '-s', '-L', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'https://www.bcp.com.bo/']' returned non-zero exit status 6.)"
     },
     {
       "banco": "BancoSol",
       "compra": 10.85,
       "venta": 12.3,
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-11",
       "estado": "ok"
     }
   ]
