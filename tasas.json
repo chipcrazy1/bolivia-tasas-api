@@ -1,5 +1,5 @@
 {
-  "actualizado_bot": "2026-12-11 01:32:06",
+  "actualizado_bot": "2026-12-11 05:45:23",
   "binance_usdt": {
     "compra": 11.96,
     "venta": 12.2,
@@ -62,10 +62,10 @@
     },
     {
       "banco": "Banco de Crédito de Bolivia",
-      "compra": 11.55,
-      "venta": 12.35,
-      "fecha": "2026-12-10",
-      "estado": "cached (Command '['curl', '-s', '-L', '--max-time', '25', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'https://www.bcp.com.bo/']' returned non-zero exit status 6.)"
+      "compra": 11.5,
+      "venta": 12.3,
+      "fecha": "2026-12-11",
+      "estado": "ok"
     },
     {
       "banco": "BancoSol",
