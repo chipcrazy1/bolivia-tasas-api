@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-12 05:17:32",
+  "actualizado_bot": "2026-12-12 09:03:38",
   "binance_usdt": {
-    "compra": 11.99,
-    "venta": 11.95,
+    "compra": 11.97,
+    "venta": 11.92,
     "estado": "ok"
   },
   "bcb": {
@@ -30,7 +30,7 @@
       "compra": 10.91,
       "venta": 12.26,
       "fecha": "2026-12-12",
-      "estado": "cached (Expecting value: line 1 column 1 (char 0))"
+      "estado": "ok"
     },
     {
       "banco": "Banco Ganadero",
@@ -51,7 +51,7 @@
       "compra": 11.2,
       "venta": 12.3,
       "fecha": "2026-12-11",
-      "estado": "cached (HTTPSConnectionPool(host='www.bnb.com.bo', port=443): Max retries exceeded with url: /PortalBNB/Principal/BancaPersonas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bnb.com.bo', port=443) at 0x753d3449baa0>, 'Connection to www.bnb.com.bo timed out. (connect timeout=20)')))"
+      "estado": "cached (HTTPSConnectionPool(host='www.bnb.com.bo', port=443): Max retries exceeded with url: /PortalBNB/Principal/BancaPersonas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bnb.com.bo', port=443) at 0x72fb37954800>, 'Connection to www.bnb.com.bo timed out. (connect timeout=20)')))"
     },
     {
       "banco": "Banco Unión",
