@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-12 13:00:35",
+  "actualizado_bot": "2026-12-12 16:56:28",
   "binance_usdt": {
-    "compra": 11.95,
-    "venta": 11.99,
+    "compra": 11.96,
+    "venta": 11.93,
     "estado": "ok"
   },
   "bcb": {
@@ -30,7 +30,7 @@
       "compra": 10.91,
       "venta": 12.26,
       "fecha": "2026-12-12",
-      "estado": "ok"
+      "estado": "cached (403 Client Error: Forbidden for url: https://www.bancofie.com.bo/api/tcl)"
     },
     {
       "banco": "Banco Ganadero",
