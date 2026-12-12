@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-11 17:00:40",
+  "actualizado_bot": "2026-12-11 21:19:00",
   "binance_usdt": {
-    "compra": 11.99,
-    "venta": 11.96,
+    "compra": 11.98,
+    "venta": 11.97,
     "estado": "ok"
   },
   "bcb": {
@@ -44,14 +44,14 @@
       "compra": 10.9,
       "venta": 12.3,
       "fecha": "2026-12-11",
-      "estado": "ok"
+      "estado": "cached (Command '['curl', '-s', '-k', '--max-time', '20', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'https://backportal.bmsc.com.bo:1443/api/bmscservices/tipotre']' returned non-zero exit status 28.)"
     },
     {
       "banco": "Banco Nacional de Bolivia",
       "compra": 11.2,
       "venta": 12.3,
       "fecha": "2026-12-11",
-      "estado": "cached (HTTPSConnectionPool(host='www.bnb.com.bo', port=443): Max retries exceeded with url: /PortalBNB/Principal/BancaPersonas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bnb.com.bo', port=443) at 0x7284e719ae70>, 'Connection to www.bnb.com.bo timed out. (connect timeout=20)')))"
+      "estado": "cached (HTTPSConnectionPool(host='www.bnb.com.bo', port=443): Max retries exceeded with url: /PortalBNB/Principal/BancaPersonas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bnb.com.bo', port=443) at 0x7bfab9991af0>, 'Connection to www.bnb.com.bo timed out. (connect timeout=20)')))"
     },
     {
       "banco": "Banco Unión",
