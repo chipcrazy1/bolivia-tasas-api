@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-12 09:03:38",
+  "actualizado_bot": "2026-12-12 13:00:35",
   "binance_usdt": {
-    "compra": 11.97,
-    "venta": 11.92,
+    "compra": 11.95,
+    "venta": 11.99,
     "estado": "ok"
   },
   "bcb": {
@@ -48,15 +48,15 @@
     },
     {
       "banco": "Banco Nacional de Bolivia",
-      "compra": 11.2,
-      "venta": 12.3,
-      "fecha": "2026-12-11",
-      "estado": "cached (HTTPSConnectionPool(host='www.bnb.com.bo', port=443): Max retries exceeded with url: /PortalBNB/Principal/BancaPersonas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bnb.com.bo', port=443) at 0x72fb37954800>, 'Connection to www.bnb.com.bo timed out. (connect timeout=20)')))"
+      "compra": 11.11,
+      "venta": 12.21,
+      "fecha": "2026-12-12",
+      "estado": "ok"
     },
     {
       "banco": "Banco Unión",
-      "compra": 11.0,
-      "venta": 12.3,
+      "compra": 10.91,
+      "venta": 12.21,
       "fecha": "2026-12-12",
       "estado": "ok"
     },
