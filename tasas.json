@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-17 08:40:38",
+  "actualizado_bot": "2026-12-17 12:36:08",
   "binance_usdt": {
     "compra": 11.88,
-    "venta": 11.85,
+    "venta": 11.86,
     "estado": "ok"
   },
   "bcb": {
@@ -48,15 +48,15 @@
     },
     {
       "banco": "Banco Nacional de Bolivia",
-      "compra": 11.03,
-      "venta": 12.13,
-      "fecha": "2026-12-16",
-      "estado": "cached (No se encontraron tasas en HTML de BNB)"
+      "compra": 11.01,
+      "venta": 12.11,
+      "fecha": "2026-12-17",
+      "estado": "ok"
     },
     {
       "banco": "Banco Unión",
-      "compra": 10.83,
-      "venta": 12.13,
+      "compra": 10.81,
+      "venta": 12.11,
       "fecha": "2026-12-17",
       "estado": "ok"
     },
