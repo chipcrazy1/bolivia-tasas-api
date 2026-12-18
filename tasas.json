@@ -1,7 +1,7 @@
 {
-  "actualizado_bot": "2026-12-18 08:41:49",
+  "actualizado_bot": "2026-12-18 12:30:28",
   "binance_usdt": {
-    "compra": 11.86,
+    "compra": 11.87,
     "venta": 11.86,
     "estado": "ok"
   },
@@ -34,8 +34,8 @@
     },
     {
       "banco": "Banco Ganadero",
-      "compra": 10.82,
-      "venta": 12.04,
+      "compra": 10.81,
+      "venta": 12.05,
       "fecha": "2026-12-18",
       "estado": "ok"
     },
@@ -69,8 +69,8 @@
     },
     {
       "banco": "BancoSol",
-      "compra": 10.65,
-      "venta": 12.08,
+      "compra": 10.58,
+      "venta": 12.0,
       "fecha": "2026-12-18",
       "estado": "ok"
     }
