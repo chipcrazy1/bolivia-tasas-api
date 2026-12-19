@@ -1,7 +1,7 @@
 {
-  "actualizado_bot": "2026-12-19 04:33:29",
+  "actualizado_bot": "2026-12-19 08:36:33",
   "binance_usdt": {
-    "compra": 11.93,
+    "compra": 11.89,
     "venta": 11.88,
     "estado": "ok"
   },
@@ -14,7 +14,7 @@
     {
       "banco": "Banco BISA",
       "compra": 11.04,
-      "venta": 11.87,
+      "venta": 11.95,
       "fecha": "2026-12-19",
       "estado": "ok"
     },
