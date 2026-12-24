@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-24 08:46:47",
+  "actualizado_bot": "2026-12-24 12:41:08",
   "binance_usdt": {
-    "compra": 11.8,
-    "venta": 11.79,
+    "compra": 11.79,
+    "venta": 11.78,
     "estado": "ok"
   },
   "bcb": {
@@ -14,7 +14,7 @@
     {
       "banco": "Banco BISA",
       "compra": 10.98,
-      "venta": 11.88,
+      "venta": 11.91,
       "fecha": "2026-12-24",
       "estado": "ok"
     },
@@ -69,8 +69,8 @@
     },
     {
       "banco": "BancoSol",
-      "compra": 10.5,
-      "venta": 11.92,
+      "compra": 10.51,
+      "venta": 11.93,
       "fecha": "2026-12-24",
       "estado": "ok"
     }
