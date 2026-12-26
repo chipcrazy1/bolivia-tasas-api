@@ -1,5 +1,5 @@
 {
-  "actualizado_bot": "2026-12-26 00:40:26",
+  "actualizado_bot": "2026-12-26 04:37:26",
   "binance_usdt": {
     "compra": 11.85,
     "venta": 11.85,
@@ -37,7 +37,7 @@
       "compra": 10.8,
       "venta": 11.98,
       "fecha": "2026-12-26",
-      "estado": "ok"
+      "estado": "cached (Page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://www.bg.com.bo/\", waiting until \"networkidle\"\n)"
     },
     {
       "banco": "Banco Mercantil Santa Cruz",
