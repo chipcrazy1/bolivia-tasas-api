@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-26 04:37:26",
+  "actualizado_bot": "2026-12-26 08:38:07",
   "binance_usdt": {
-    "compra": 11.85,
-    "venta": 11.85,
+    "compra": 11.86,
+    "venta": 11.84,
     "estado": "ok"
   },
   "bcb": {
@@ -37,14 +37,14 @@
       "compra": 10.8,
       "venta": 11.98,
       "fecha": "2026-12-26",
-      "estado": "cached (Page.goto: Timeout 35000ms exceeded.\nCall log:\n  - navigating to \"https://www.bg.com.bo/\", waiting until \"networkidle\"\n)"
+      "estado": "ok"
     },
     {
       "banco": "Banco Mercantil Santa Cruz",
       "compra": 10.67,
       "venta": 11.98,
       "fecha": "2026-12-26",
-      "estado": "ok"
+      "estado": "cached (Command '['curl', '-s', '-k', '--max-time', '20', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'https://backportal.bmsc.com.bo:1443/api/bmscservices/tipotre']' returned non-zero exit status 28.)"
     },
     {
       "banco": "Banco Nacional de Bolivia",
