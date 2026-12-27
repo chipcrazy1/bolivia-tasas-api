@@ -1,5 +1,5 @@
 {
-  "actualizado_bot": "2026-12-26 20:42:24",
+  "actualizado_bot": "2026-12-27 00:43:50",
   "binance_usdt": {
     "compra": 11.88,
     "venta": 11.86,
@@ -7,7 +7,7 @@
   },
   "bcb": {
     "tco_compra": 11.68,
-    "fecha": "2026-12-26",
+    "fecha": "2026-12-27",
     "estado": "ok"
   },
   "bancos": [
@@ -15,14 +15,14 @@
       "banco": "Banco BISA",
       "compra": 10.98,
       "venta": 11.91,
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "estado": "ok"
     },
     {
       "banco": "Banco Económico",
       "compra": 10.68,
       "venta": 11.98,
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "estado": "ok"
     },
     {
@@ -36,14 +36,14 @@
       "banco": "Banco Ganadero",
       "compra": 10.8,
       "venta": 11.98,
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "estado": "ok"
     },
     {
       "banco": "Banco Mercantil Santa Cruz",
       "compra": 10.67,
       "venta": 11.98,
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "estado": "ok"
     },
     {
@@ -51,27 +51,27 @@
       "compra": 10.88,
       "venta": 11.98,
       "fecha": "2026-12-26",
-      "estado": "cached (HTTPSConnectionPool(host='www.bnb.com.bo', port=443): Max retries exceeded with url: /PortalBNB/Principal/BancaPersonas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bnb.com.bo', port=443) at 0x7fd5c4a9a1b0>, 'Connection to www.bnb.com.bo timed out. (connect timeout=20)')))"
+      "estado": "cached (HTTPSConnectionPool(host='www.bnb.com.bo', port=443): Max retries exceeded with url: /PortalBNB/Principal/BancaPersonas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bnb.com.bo', port=443) at 0x7ff94c9acfb0>, 'Connection to www.bnb.com.bo timed out. (connect timeout=20)')))"
     },
     {
       "banco": "Banco Unión",
       "compra": 10.68,
       "venta": 11.98,
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "estado": "ok"
     },
     {
       "banco": "Banco de Crédito de Bolivia",
       "compra": 11.18,
       "venta": 11.98,
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "estado": "ok"
     },
     {
       "banco": "BancoSol",
       "compra": 10.51,
       "venta": 11.93,
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "estado": "ok"
     }
   ]
