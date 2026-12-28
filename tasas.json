@@ -1,5 +1,5 @@
 {
-  "actualizado_bot": "2026-12-28 08:49:08",
+  "actualizado_bot": "2026-12-28 12:44:19",
   "binance_usdt": {
     "compra": 11.88,
     "venta": 11.86,
@@ -23,7 +23,7 @@
       "compra": 10.68,
       "venta": 11.98,
       "fecha": "2026-12-28",
-      "estado": "cached (No se encontro Compra/Venta en texto renderizado de Baneco)"
+      "estado": "ok"
     },
     {
       "banco": "Banco FIE",
@@ -44,14 +44,14 @@
       "compra": 10.67,
       "venta": 11.98,
       "fecha": "2026-12-28",
-      "estado": "ok"
+      "estado": "cached (Command '['curl', '-s', '-k', '--max-time', '20', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'https://backportal.bmsc.com.bo:1443/api/bmscservices/tipotre']' returned non-zero exit status 28.)"
     },
     {
       "banco": "Banco Nacional de Bolivia",
       "compra": 10.88,
       "venta": 11.98,
-      "fecha": "2026-12-26",
-      "estado": "cached (HTTPSConnectionPool(host='www.bnb.com.bo', port=443): Max retries exceeded with url: /PortalBNB/Principal/BancaPersonas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bnb.com.bo', port=443) at 0x7f785d74aab0>, 'Connection to www.bnb.com.bo timed out. (connect timeout=20)')))"
+      "fecha": "2026-12-28",
+      "estado": "ok"
     },
     {
       "banco": "Banco Unión",
