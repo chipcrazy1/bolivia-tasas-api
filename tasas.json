@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-29 08:47:25",
+  "actualizado_bot": "2026-12-29 12:43:13",
   "binance_usdt": {
-    "compra": 11.93,
-    "venta": 11.92,
+    "compra": 11.91,
+    "venta": 11.95,
     "estado": "ok"
   },
   "bcb": {
@@ -14,7 +14,7 @@
     {
       "banco": "Banco BISA",
       "compra": 10.99,
-      "venta": 11.92,
+      "venta": 11.97,
       "fecha": "2026-12-29",
       "estado": "ok"
     },
@@ -48,15 +48,15 @@
     },
     {
       "banco": "Banco Nacional de Bolivia",
-      "compra": 10.88,
-      "venta": 11.98,
-      "fecha": "2026-12-28",
-      "estado": "cached (HTTPSConnectionPool(host='www.bnb.com.bo', port=443): Max retries exceeded with url: /PortalBNB/Principal/BancaPersonas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bnb.com.bo', port=443) at 0x7efed8cc56a0>, 'Connection to www.bnb.com.bo timed out. (connect timeout=20)')))"
+      "compra": 10.89,
+      "venta": 11.99,
+      "fecha": "2026-12-29",
+      "estado": "ok"
     },
     {
       "banco": "Banco Unión",
-      "compra": 10.68,
-      "venta": 11.98,
+      "compra": 10.69,
+      "venta": 11.99,
       "fecha": "2026-12-29",
       "estado": "ok"
     },
@@ -69,8 +69,8 @@
     },
     {
       "banco": "BancoSol",
-      "compra": 10.51,
-      "venta": 11.93,
+      "compra": 10.52,
+      "venta": 11.94,
       "fecha": "2026-12-29",
       "estado": "ok"
     }
