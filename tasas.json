@@ -1,7 +1,7 @@
 {
-  "actualizado_bot": "2026-12-30 00:50:26",
+  "actualizado_bot": "2026-12-30 04:49:23",
   "binance_usdt": {
-    "compra": 12.03,
+    "compra": 12.04,
     "venta": 12.01,
     "estado": "ok"
   },
@@ -44,7 +44,7 @@
       "compra": 10.79,
       "venta": 12.1,
       "fecha": "2026-12-30",
-      "estado": "ok"
+      "estado": "cached (Command '['curl', '-s', '-k', '--max-time', '20', '-A', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'https://backportal.bmsc.com.bo:1443/api/bmscservices/tipotre']' returned non-zero exit status 28.)"
     },
     {
       "banco": "Banco Nacional de Bolivia",
