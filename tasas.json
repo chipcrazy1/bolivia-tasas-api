@@ -1,28 +1,28 @@
 {
-  "actualizado_bot": "2026-12-29 20:44:06",
+  "actualizado_bot": "2026-12-30 00:50:26",
   "binance_usdt": {
-    "compra": 12.02,
+    "compra": 12.03,
     "venta": 12.01,
     "estado": "ok"
   },
   "bcb": {
-    "tco_compra": 11.69,
-    "fecha": "2026-12-29",
+    "tco_compra": 11.8,
+    "fecha": "2026-12-30",
     "estado": "ok"
   },
   "bancos": [
     {
       "banco": "Banco BISA",
-      "compra": 10.99,
-      "venta": 11.97,
-      "fecha": "2026-12-29",
+      "compra": 11.1,
+      "venta": 12.08,
+      "fecha": "2026-12-30",
       "estado": "ok"
     },
     {
       "banco": "Banco Económico",
-      "compra": 10.69,
-      "venta": 11.99,
-      "fecha": "2026-12-29",
+      "compra": 10.8,
+      "venta": 12.1,
+      "fecha": "2026-12-30",
       "estado": "ok"
     },
     {
@@ -35,43 +35,43 @@
     {
       "banco": "Banco Ganadero",
       "compra": 10.8,
-      "venta": 12.01,
-      "fecha": "2026-12-29",
+      "venta": 12.12,
+      "fecha": "2026-12-30",
       "estado": "ok"
     },
     {
       "banco": "Banco Mercantil Santa Cruz",
-      "compra": 10.68,
-      "venta": 11.99,
-      "fecha": "2026-12-29",
+      "compra": 10.79,
+      "venta": 12.1,
+      "fecha": "2026-12-30",
       "estado": "ok"
     },
     {
       "banco": "Banco Nacional de Bolivia",
-      "compra": 10.89,
-      "venta": 11.99,
-      "fecha": "2026-12-29",
+      "compra": 11.0,
+      "venta": 12.1,
+      "fecha": "2026-12-30",
       "estado": "ok"
     },
     {
       "banco": "Banco Unión",
       "compra": 10.69,
       "venta": 11.99,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "estado": "ok"
     },
     {
       "banco": "Banco de Crédito de Bolivia",
-      "compra": 11.19,
-      "venta": 11.99,
-      "fecha": "2026-12-29",
+      "compra": 11.3,
+      "venta": 12.1,
+      "fecha": "2026-12-30",
       "estado": "ok"
     },
     {
       "banco": "BancoSol",
       "compra": 10.52,
       "venta": 11.94,
-      "fecha": "2026-12-29",
+      "fecha": "2026-12-30",
       "estado": "ok"
     }
   ]
