@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2026-12-30 16:38:03",
+  "actualizado_bot": "2026-12-30 20:42:08",
   "binance_usdt": {
-    "compra": 12.0,
-    "venta": 11.99,
+    "compra": 11.99,
+    "venta": 11.98,
     "estado": "ok"
   },
   "bcb": {
@@ -58,7 +58,7 @@
       "compra": 10.8,
       "venta": 12.1,
       "fecha": "2026-12-30",
-      "estado": "ok"
+      "estado": "cached (HTTPSConnectionPool(host='www.bancounion.com.bo', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.bancounion.com.bo', port=443): Failed to resolve 'www.bancounion.com.bo' ([Errno -3] Temporary failure in name resolution)\")))"
     },
     {
       "banco": "Banco de Crédito de Bolivia",
