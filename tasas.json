@@ -1,8 +1,8 @@
 {
-  "actualizado_bot": "2027-01-01 08:44:23",
+  "actualizado_bot": "2027-01-01 12:40:47",
   "binance_usdt": {
-    "compra": 11.99,
-    "venta": 11.97,
+    "compra": 12.0,
+    "venta": 11.99,
     "estado": "ok"
   },
   "bcb": {
