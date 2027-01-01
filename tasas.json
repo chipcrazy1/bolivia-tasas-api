@@ -1,13 +1,13 @@
 {
-  "actualizado_bot": "2026-12-31 20:46:23",
+  "actualizado_bot": "2027-01-01 00:53:22",
   "binance_usdt": {
     "compra": 12.0,
-    "venta": 11.99,
+    "venta": 11.96,
     "estado": "ok"
   },
   "bcb": {
-    "tco_compra": 11.86,
-    "fecha": "2026-12-31",
+    "tco_compra": 11.9,
+    "fecha": "2027-01-01",
     "estado": "ok"
   },
   "bancos": [
@@ -20,37 +20,37 @@
     },
     {
       "banco": "Banco Económico",
-      "compra": 10.86,
-      "venta": 12.16,
-      "fecha": "2026-12-31",
+      "compra": 10.9,
+      "venta": 12.2,
+      "fecha": "2027-01-01",
       "estado": "ok"
     },
     {
       "banco": "Banco FIE",
-      "compra": 10.86,
-      "venta": 12.21,
-      "fecha": "2026-12-31",
+      "compra": 10.9,
+      "venta": 12.25,
+      "fecha": "2027-01-01",
       "estado": "ok"
     },
     {
       "banco": "Banco Ganadero",
       "compra": 10.9,
-      "venta": 12.18,
-      "fecha": "2026-12-31",
+      "venta": 12.22,
+      "fecha": "2027-01-01",
       "estado": "ok"
     },
     {
       "banco": "Banco Mercantil Santa Cruz",
-      "compra": 10.85,
-      "venta": 12.16,
-      "fecha": "2026-12-31",
+      "compra": 10.89,
+      "venta": 12.2,
+      "fecha": "2027-01-01",
       "estado": "ok"
     },
     {
       "banco": "Banco Nacional de Bolivia",
-      "compra": 11.06,
-      "venta": 12.16,
-      "fecha": "2026-12-31",
+      "compra": 11.1,
+      "venta": 12.2,
+      "fecha": "2027-01-01",
       "estado": "ok"
     },
     {
@@ -62,16 +62,16 @@
     },
     {
       "banco": "Banco de Crédito de Bolivia",
-      "compra": 11.36,
-      "venta": 12.16,
-      "fecha": "2026-12-31",
+      "compra": 11.4,
+      "venta": 12.2,
+      "fecha": "2027-01-01",
       "estado": "ok"
     },
     {
       "banco": "BancoSol",
       "compra": 10.67,
       "venta": 12.21,
-      "fecha": "2026-12-31",
+      "fecha": "2027-01-01",
       "estado": "ok"
     }
   ]
